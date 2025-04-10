@@ -1,0 +1,9 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Database Test Suite" parallel="none">
+    <test name="Schema Validation Tests">
+        <classes>
+            <class name="com.database.tests.SchemaValidationTest"/>
+            <class name="com.database.tests.CRUDOperationsTest"/>
+        </classes>
+    </test>
+</suite>
